@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diffuse Film"
+  short_description: "Create luminous white-paper film zine posters"
+  default_prompt: "Use $diffuse-film to turn this theme or image into a luminous white-paper film zine poster."
